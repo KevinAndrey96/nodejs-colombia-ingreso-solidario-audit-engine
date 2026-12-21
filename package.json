@@ -32,7 +32,7 @@
   "homepage": "https://github.com/KevinAndrey96/nodejs-colombia-ingreso-solidario-audit-engine#readme",
   "dependencies": {
     "express": "^4.22.3",
-    "mysql2": "^2.1.0",
+    "mysql2": "^3.25.0",
     "sequelize": "^6.37.8"
   },
   "devDependencies": {
